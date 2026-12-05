@@ -1,6 +1,0 @@
-{
-  "name": "ObraLab Guard",
-  "description": "Plataforma AEC de auditoría normativa de agregados y concreto (NTP/RNE), optimización de mezclas en obra y protección ciber-documental con IA verificable.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
